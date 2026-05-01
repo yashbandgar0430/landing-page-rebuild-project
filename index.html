@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anshul Medora</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="site-wrapper">
+ 
+
+<header class="navbar">
+
+  <!-- Logo -->
+  <div class="logo">
+    <img src="images/logo.webp" alt="logo">
+  </div>
+
+  <!-- Desktop Menu -->
+  <nav class="menu">
+    <ul>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#prices">Prices</a></li>
+      <li><a href="#floor">Floor Plan</a></li>
+      <li><a href="#amenities">Amenities</a></li>
+      <li><a href="#specifications">Specifications</a></li>
+      <li><a href="#location">Location</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- Right Buttons -->
+  <div class="nav-buttons">
+    <button class="enquire" onclick="openEnquireModal()">Enquire Now</button>
+    <a href="https://wa.me/919503191919" target="_blank" class="whatsapp">WhatsApp</a>
+  </div>
+
+  <!-- Mobile Menu Icon -->
+  <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+</header>
+
+<!-- MOBILE FULL SCREEN MENU -->
+<div class="mobile-menu" id="mobileMenu">
+
+  <div class="mobile-header">
+    <img src="images/logo.webp">
+    <span onclick="toggleMenu()">✕</span>
+  </div>
+
+  <ul>
+    <li><a href="#overview">Overview</a></li>
+    <li><a href="#prices">Prices</a></li>
+    <li><a href="#floor">Floor Plan</a></li>
+    <li><a href="#amenities">Amenities</a></li>
+    <li><a href="#specifications">Specifications</a></li>
+    <li><a href="#location">Location</a></li>
+    <li><a href="#about">About</a></li>
+  </ul>
+
+  <button class="mobile-enquire" onclick="openEnquireModal()">Enquire Now</button>
+
+  <a href="https://wa.me/919503191919" class="mobile-whatsapp" target="_blank">
+    WhatsApp
+  </a>
+
+</div>
+
+
+</header>
+
+<!--Hero Secction-->
+<section class="hero">
+    <div class="hero-overlay"></div>
+<div class="hero-content">
+    <h1 class="top-text">Homes That</h1>
+    <h2 class="main-text">Celebrate Her</h2>
+    <p class="sub-text">2 & 3 BHK Beautiful Homes</p>
+    <button class="hero-btn" onclick="openEnquireModal()"> Enquire Now →</button>
+</div>
+
+</section>
+
+<!--Welcome to world section-->
+ <section class="section" id="overview">
+    <div class="left-image">
+      <img src="images/apart.jpg" alt="Building Image">
+    </div>
+
+    <div class="right-content">
+      <p class="sub-title">Anshul Medora</p>
+
+      <h1 class="main-title">
+        Welcome to the world of happy women!
+      </h1>
+
+     <p class="description">
+    Whether she’s a mother, a daughter, a professional, or a caregiver, every woman brings life and love to a home.As a 
+    strong central figure in the family, she is the vital link that connects people, hearts, and worlds to each other. 
+    She is there for everyone, every single minute! The greatest gift we can give her is a world that makes her feel better 
+    and happier.Welcome to Anshul Medora, a home crafted for her, around her. A space that reflects her dreams, her strength, 
+    and her countless roles.
+</p>
+
+<p class="description">
+  The thoughtful, women-centric amenities of Anshul Medora understand her rhythm and support her every day. From a covered
+   swimming pool that offers privacy to an exclusive yoga and Zumba studio, every space here is designed to let her breathe,
+    move, and feel free. We know how many hats a woman wears in a single day. We’ve ensured that she gets the room to just be herself.
+</p>
+
+<a href="javascript:void(0)" class="download-btn" onclick="openEnquireModal()"> Download Brochure </a>
+    </div>
+</section>
+
+   <!-- Future-Centric Lifestyle Section -->
+  <section class="lifestyle-section">
+    <div class="lifestyle-top">
+      <div class="lifestyle-left">
+        <h2 class="lifestyle-main-title">
+          Shaping a Future-Centric <br>
+          Lifestyle at Anshul Medora
+        </h2>
+
+        <p class="lifestyle-sub-title">FEATURES:</p>
+      </div>
+
+      <div class="lifestyle-right">
+        <img src="images/Future.png" alt="Lifestyle Image">
+      </div>
+    </div>
+     <div class="lifestyle-boxes">
+      <div class="lifestyle-card">
+        <div class="lifestyle-icon">🛋</div>
+        <h3>Empowered Living</h3>
+        <p>A safe, supportive space focused on privacy, security, and wellness for women.</p>
+      </div>
+
+      <div class="lifestyle-card">
+        <div class="lifestyle-icon">〰</div>
+        <h3>Growing Community</h3>
+        <p>Lush open areas and secure spaces designed for lasting comfort and bonds.</p>
+      </div>
+      <div class="lifestyle-card">
+        <div class="lifestyle-icon">☀</div>
+        <h3>Future Infrastructure</h3>
+        <p>Eco-friendly features like solar heating and backup power ensure sustainability.</p>
+      </div>
+
+      <div class="lifestyle-card">
+        <div class="lifestyle-icon">⌂</div>
+        <h3>Smart Design</h3>
+        <p>Well-planned layouts with fresh air and calm surroundings for balanced living.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Comfort Section -->
+<section class="comfort-section">
+  <div class="comfort-container">
+    <div class="comfort-left">
+      <p class="comfort-subtitle">Anshul Medora</p>
+
+      <h2 class="comfort-title">
+        Where her comfort<br>
+        shapes the family’s joy.
+      </h2>
+
+      <p class="comfort-description">
+        When the lady of the house feels centered, the whole family thrives. That is why at Anshul Medora, we have decided to craft spaces that make life easier – for her. Thoughtfully-planned layouts minimise the everyday rush while calming corners and leisure zones offer the space to recharge.
+      </p>
+
+      <p class="comfort-description">
+        Choosing a home at Anshul Medora isn't just about having a place to live in – it is about creating a lifestyle designed to ease her day, lift her spirits, and ensure that the one who makes our lives better has the best space to feel her best self.
+      </p>
+    </div>
+
+    <div class="comfort-right">
+      <img src="images/apart2.jpg" alt="Building Image">
+    </div>
+  </div>
+</section>
+
+<!-- Configurations & Pricing Section -->
+<section class="pricing-section" id="prices">
+  <div class="pricing-header">
+    <h2 class="pricing-title">Configurations & Pricing</h2>
+    <p class="pricing-subtitle">Floor plans crafted with her in mind. All prices are All-Inclusive.</p>
+  </div>
+
+  <div class="pricing-cards">
+    <div class="pricing-card">
+      <h3>2 BHK</h3>
+      <p class="carpet-area">📏 Carpet Area: 698 Sq.ft</p>
+      <p class="price-range">Price Range (all inclusive): <span>₹65.5L → ₹68.5L*</span></p>
+      <a href="#" class="price-btn">Get Price Details</a>
+    </div>
+
+    <div class="pricing-card">
+      <h3>3 BHK</h3>
+      <p class="carpet-area">📏 Carpet Area: 930–936 Sq.ft</p>
+      <p class="price-range">Price Range (all inclusive): <span>₹86L → ₹91L*</span></p>
+      <a href="#" class="price-btn">Get Price Details</a>
+    </div>  
+  </div>
+
+  <div class="pricing-actions">
+    <a href="#" class="download-cost">⬇ Download Cost Sheet</a>
+    <a href="#" class="callback-btn">📞 Request a Callback</a>
+  </div>
+</section>
+
+
+<!-- Floor Plans Section -->
+<section class="floor-section" id="floorplan">
+  <div class="floor-header">
+    <h2 class="floor-title">Floor Plans</h2>
+    <p class="floor-subtitle">Explore the meticulously designed layouts for our spacious residences.</p>
+  </div>
+
+  <div class="floor-cards">
+    <div class="floor-card" onclick="openModal('images/2BHK.jpg', '2 BHK')">
+      <img src="images/2BHk.jpg" alt="2 BHK Plan">
+      <div class="floor-bottom">2 BHK Plan</div>
+    </div>
+
+    <div class="floor-card" onclick="openModal('images/3BHKjpg.jpg','3 BHK A')">
+      <img src="images/3BHKjpg.jpg" alt="3 BHK Plan">
+      <div class="floor-bottom">3 BHK Plan</div>
+    </div>
+  </div>
+</section>
+
+<!-- Modal -->
+<div id="floorModal" class="floor-modal">
+  <div class="floor-modal-content">
+    <span class="close-btn" onclick="closeModal()">&times;</span>
+    <h2 id="modalTitle"></h2>
+    <img id="modalImage" src="" alt="Floor Plan Large">
+  </div>
+</div>
+
+<script>
+function openModal(imageSrc, title) {
+  document.getElementById('floorModal').style.display = 'flex';
+  document.getElementById('modalImage').src = imageSrc;
+  document.getElementById('modalTitle').innerText = title;
+}
+
+function closeModal() {
+  document.getElementById('floorModal').style.display = 'none';
+}
+
+window.onclick = function(event) {
+  const modal = document.getElementById('floorModal');
+  if (event.target === modal) {
+    modal.style.display = 'none';
+  }
+}
+</script>
+
+
+<!-- Amenities Section -->
+<section class="amenities-section" id="amenities">
+  <div class="amenities-header">
+    <h2 class="amenities-title">World-Class Amenities</h2>
+    <p class="amenities-subtitle">Curated indulgences designed to bring immense joy to your family.</p>
+    <h3 class="amenities-heading">Podium & Clubhouse Amenities</h3>
+  </div>
+
+  <div class="amenities-cards">
+    <div class="amenity-card">
+      <div class="amenity-icon">〰</div>
+      <h4>Swimming Pool</h4>
+    </div>
+
+    <div class="amenity-card">
+      <div class="amenity-icon">☺</div>
+      <h4>Kids’ Pool</h4>
+    </div>
+
+    <div class="amenity-card">
+      <div class="amenity-icon">◔</div>
+      <h4>Pool Deck Area</h4>
+    </div>
+
+    <div class="amenity-card">
+      <div class="amenity-icon">✧</div>
+      <h4>Party Lawn</h4>
+    </div>
+  </div>
+</section>
+
+
+<!-- Landscape Amenities Section -->
+<section class="landscape-section" >
+  <div class="landscape-header">
+    <h3 class="landscape-heading">Landscape Amenities</h3>
+  </div>
+
+  <div class="landscape-cards">
+    <div class="landscape-card"><div class="landscape-icon">⚔</div><h4>Play Court</h4></div>
+    <div class="landscape-card"><div class="landscape-icon">🏋</div><h4>Open Gym</h4></div>
+    <div class="landscape-card"><div class="landscape-icon">◉</div><h4>Senior Citizen’s Plaza</h4></div>
+    <div class="landscape-card"><div class="landscape-icon">🌿</div><h4>Kitchen Garden</h4></div>
+    <div class="landscape-card"><div class="landscape-icon">☺</div><h4>Kids’ Play Area</h4></div>
+    <div class="landscape-card"><div class="landscape-icon">🛋</div><h4>Sit-out Area</h4></div>
+    <div class="landscape-card"><div class="landscape-icon">✧</div><h4>Multipurpose Lawn</h4></div>
+    <div class="landscape-card"><div class="landscape-icon">🧘</div><h4>Yoga Deck</h4></div>
+  </div>
+</section>
+
+
+
+<!-- Thoughtful Living Gallery Section -->
+<section class="gallery-section">
+  <div class="gallery-header">
+    <h2 class="gallery-title">Anshul Medora - Thoughtful Living</h2>
+    <p class="gallery-subtitle">A glimpse into the exquisite interiors of Anshul Medora.</p>
+  </div>
+
+  <div class="gallery-wrapper">
+    <button class="gallery-arrow" onclick="prevGallery()">&#8592;</button>
+
+    <div class="gallery-images" id="galleryImages">
+      <img src="images/apart.jpg" alt="Apartment 1" onclick="openGalleryModal('images/apart.jpg')">
+      <img src="images/apart4.png" alt="Apartment 2" onclick="openGalleryModal('images/apart4.png')">
+      <img src="images/apart3.png" alt="Apartment 3" onclick="openGalleryModal('images/apart3.png')">
+      <img src="images/landplan.jpg" alt="Apartment 4" onclick="openGalleryModal('images/landplan.jpg')" style="display:none;">
+      <img src="images/hero.jpg" alt="Apartment 5" onclick="openGalleryModal('images/hero.jpg')" style="display:none;">
+      <img src="images/campus.jpg" alt="Apartment 6" onclick="openGalleryModal('images/campus.jpg')" style="display:none;">
+    </div>
+
+    <button class="gallery-arrow" onclick="nextGallery()">&#8594;</button>
+  </div>
+
+<div class="gallery-btn-wrap">
+  <a href="javascript:void(0)" class="gallery-download-btn" onclick="openEnquireModal()">
+    Download Brochure
+  </a>
+</div>
+</section>
+
+<!-- Gallery Modal -->
+<div id="galleryModal" class="gallery-modal">
+  <div class="gallery-modal-content">
+    <span class="gallery-close" onclick="closeGalleryModal()">&times;</span>
+    <img id="galleryModalImg" src="" alt="Large Apartment View">
+  </div>
+</div>
+
+<script>
+function openGalleryModal(imageSrc) {
+  document.getElementById('galleryModal').style.display = 'flex';
+  document.getElementById('galleryModalImg').src = imageSrc;
+}
+
+function closeGalleryModal() {
+  document.getElementById('galleryModal').style.display = 'none';
+}
+
+window.addEventListener('click', function(event) {
+  const modal = document.getElementById('galleryModal');
+  if (event.target === modal) {
+    modal.style.display = 'none';
+  }
+});
+let galleryPage = 1;
+
+function nextGallery() {
+  const images = document.querySelectorAll('#galleryImages img');
+
+  if (galleryPage === 1) {
+    images.forEach(img => {
+      img.style.transition = 'all 0.6s ease';
+      img.style.opacity = '0';
+      img.style.transform = 'translateX(40px)';
+    });
+
+    setTimeout(() => {
+      images.forEach(img => {
+        img.style.display = 'none';
+      });
+
+      images[3].style.display = 'block';
+      images[4].style.display = 'block';
+      images[5].style.display = 'block';
+
+      setTimeout(() => {
+        images[3].style.opacity = '1';
+        images[4].style.opacity = '1';
+        images[5].style.opacity = '1';
+        images[3].style.transform = 'translateX(0)';
+        images[4].style.transform = 'translateX(0)';
+        images[5].style.transform = 'translateX(0)';
+      }, 100);
+
+      galleryPage = 2;
+    }, 400);
+  }
+}function prevGallery() {
+  const images = document.querySelectorAll('#galleryImages img');
+
+  if (galleryPage === 2) {
+    images.forEach(img => {
+      img.style.transition = 'all 0.6s ease';
+      img.style.opacity = '0';
+      img.style.transform = 'translateX(-40px)';
+    });
+
+    setTimeout(() => {
+      images.forEach(img => {
+        img.style.display = 'none';
+      });
+
+      images[0].style.display = 'block';
+      images[1].style.display = 'block';
+      images[2].style.display = 'block';
+
+      setTimeout(() => {
+        images[0].style.opacity = '1';
+        images[1].style.opacity = '1';
+        images[2].style.opacity = '1';
+        images[0].style.transform = 'translateX(0)';
+        images[1].style.transform = 'translateX(0)';
+        images[2].style.transform = 'translateX(0)';
+      }, 100);
+
+      galleryPage = 1;
+    }, 400);
+  }
+}
+</script>
+
+
+
+<!-- Specifications Section -->
+<section class="specifications-section" id="specifications">
+  <div class="specifications-header">
+    <h2 class="specifications-title">Specifications</h2>
+  </div>
+
+  <div class="specifications-cards">
+
+    <div class="spec-card">
+      <div class="spec-top">
+        <div class="spec-icon">⚒</div>
+        <h3>Structure</h3>
+      </div>
+      <ul>
+        <li>RCC framework structure of the building</li>
+        <li>6” internal and external walls</li>
+        <li>External double-coat plaster</li>
+        <li>Internal gypsum plaster</li>
+        <li>Dado tiles up to slab level in all bathrooms</li>
+      </ul>
+</div>
+
+    <div class="spec-card">
+      <div class="spec-top">
+        <div class="spec-icon">🚪</div>
+        <h3>Windows / Doors</h3>
+      </div>
+      <ul>
+        <li>Laminated main and internal flush doors</li>
+        <li>Sliding door or foldable door for terraces</li>
+        <li>2- or 3-track sliding windows with mosquito net and invisible safety grill</li>
+        <li>Full body tile sill at the bottom for all windows</li>
+        <li>SS grill railing for balcony</li>
+      </ul>
+    </div>
+
+    <div class="spec-card">
+      <div class="spec-top">
+        <div class="spec-icon">🔌</div>
+        <h3>Electrification</h3>
+      </div>
+      <ul>
+        <li>Concealed wiring and modular switches</li>
+        <li>3-Phase MSEB meter for all common spaces</li>
+        <li>Provision for geyser in bathrooms</li>
+      </ul>
+    </div>
+      <div class="spec-card">
+      <div class="spec-top">
+        <div class="spec-icon">🏠</div>
+        <h3>Common Infrastructure</h3>
+      </div>
+      <ul>
+        <li>Attractive entrance gate with security cabin</li>
+        <li>Internal roads / block paved road</li>
+        <li>Genset backup for common areas</li>
+        <li>Solar water heating system on top terrace for master bedroom</li>
+        <li>Lift for the building</li>
+        <li>Firefighting system</li>
+        <li>Underground water tank for all the phases</li>
+        <li>Overhead water tank</li>
+        <li>STP</li>
+        <li>Street lights</li>
+        <li>CCTV</li>
+        <li>EV Charging</li>
+        <li>Gas Leak Detectors</li>
+      </ul>
+    </div>
+
+  </div>
+
+    <div class="extra-spec-cards">
+
+    <div class="extra-spec-card">
+      <div class="extra-spec-top">
+        <div class="extra-spec-icon">◈</div>
+        <h3>Kitchen</h3>
+      </div>
+      <ul>
+        <li>Granite kitchen platform with stainless steel sink</li>
+        <li>Dado tile up to slab level</li>
+        <li>Dry terrace for washing machine</li>
+      </ul>
+    </div>
+
+     <div class="extra-spec-card">
+      <div class="extra-spec-top">
+        <div class="extra-spec-icon">▤</div>
+        <h3>Flooring</h3>
+      </div>
+      <ul>
+        <li>Vitrified tile flooring for all rooms</li>
+        <li>Anti-skid tiles in toilets and terraces</li>
+      </ul>
+    </div>
+
+         <div class="extra-spec-card">
+      <div class="extra-spec-top">
+        <div class="extra-spec-icon">✎</div>
+        <h3>Paint</h3>
+      </div>
+      <ul>
+        <li>Internal emulsion paint</li>
+        <li>Acrylic emulsion paint for external walls, balconies/terraces</li>
+      </ul>
+    </div>
+
+    <div class="extra-spec-card">
+      <div class="extra-spec-top">
+        <div class="extra-spec-icon">⚙</div>
+        <h3>Sanitaryware and Fittings</h3>
+      </div>
+      <ul>
+        <li>Concealed plumbing with CP fittings</li>
+        <li>Commode with flush valve</li>
+      </ul>
+    </div>
+  </div>
+</section>
+    <!-- Anshul Group Section -->
+<section class="group-section" id="about">
+  <div class="group-top">
+    <div class="group-left">
+      <img src="images/logo.webp" alt="Anshul Medora Logo" class="group-logo">
+      <h2 class="group-title">Anshul Group</h2>
+    </div>
+<div class="group-right">
+     
+        <p>
+        With a legacy rooted in trust, transparency, and excellence, Anshul Group has been shaping Pune’s skyline with 
+        thoughtfully designed spaces for over two decades. Known for their commitment to quality and customer satisfaction, 
+        the group consistently delivers homes that blend innovation with functionality.
+      </p>  
+      
+
+      <p>
+        Every project by Anshul Group stands as a testament to their attention to detail, premium construction standards, 
+        and a deep understanding of evolving lifestyle needs. With Anshul Medora, they continue their journey of crafting homes 
+        that are not just structures, but soulful spaces designed especially for the people who live in them — this time, with a
+         heartfelt focus on women.
+      </p>
+    </div>
+  </div>
+  <div class="group-stats">
+    <div class="group-box">
+      <div class="group-icon">🏆</div>
+      <h3>28+</h3>
+      <p>Years</p>
+    </div>
+
+    <div class="group-box">
+      <div class="group-icon">🏢</div>
+      <h3>30</h3>
+      <p>Projects</p>
+    </div>
+
+    <div class="group-box">
+      <div class="group-icon">☺</div>
+      <h3>3,500</h3>
+      <p>Customers</p>
+    </div>
+  </div>
+</section>
+
+<!-- Location Section -->
+<section class="location-main-section" id="location">
+
+  <!-- Heading -->
+  <div class="location-top-content">
+    <h2 class="location-main-title">Location</h2>
+    <p class="location-main-description">
+      Nestled in the evolving neighborhood of Wagholi, Anshul Medora
+      offers a perfect blend of tranquility and connectivity. Strategically
+      located with seamless access to Pune’s prime destinations, it
+      ensures that every important place in her life is just a short drive
+      away.
+    </p>
+  </div>
+    <!-- Map + Connectivity -->
+  <div class="location-bottom-wrapper">
+
+    <!-- Left Side Map -->
+    <div class="location-map-box">
+      <a href="https://maps.app.goo.gl/5okfNq4e2v4GrJu29" target="_blank" class="location-map-link">
+        Open in Maps ↗
+      </a>
+
+      <img src="images/location.png" alt="Location Map">
+    </div>
+
+    <!-- Right Side Connectivity -->
+    <div class="location-connectivity-box">
+      <h3 class="connectivity-heading">Connectivity</h3>
+
+      <div class="connectivity-grid">
+<div class="connectivity-item">
+          <div class="connectivity-icon">🏢</div>
+          <div>
+            <h4>Kharadi IT Park</h4>
+            <p>short drive</p>
+          </div>
+        </div>
+
+        <div class="connectivity-item">
+          <div class="connectivity-icon">🏙</div>
+          <div>
+            <h4>Viman Nagar</h4>
+            <p>short drive</p>
+          </div>
+           </div>
+
+        <div class="connectivity-item">
+          <div class="connectivity-icon">✈</div>
+          <div>
+            <h4>Pune Airport</h4>
+            <p>short drive</p>
+          </div>
+        </div>
+
+        <div class="connectivity-item">
+          <div class="connectivity-icon">🏫</div>
+          <div>
+            <h4>Reputed Schools</h4>
+            <p>nearby</p>
+          </div>
+        </div>
+          <div class="connectivity-item">
+          <div class="connectivity-icon">🏥</div>
+          <div>
+            <h4>Healthcare Centers</h4>
+            <p>nearby</p>
+          </div>
+        </div>
+
+        <div class="connectivity-item">
+          <div class="connectivity-icon">🛒</div>
+          <div>
+            <h4>Shopping Hubs</h4>
+            <p>nearby</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Get In Touch Section -->
+<section class="touch-main-section">
+
+  <!-- Heading -->
+  <div class="touch-top-content">
+    <h2 class="touch-main-title">Get In Touch</h2>
+    <p class="touch-main-description">
+      Curious to know more about Anshul Medora? Get in touch with us
+      today to book a visit or connect with our sales team!
+    </p>
+  </div>
+
+  <!-- Content Area -->
+  <div class="touch-content-wrapper">
+ <!-- Left Contact Info -->
+    <div class="touch-left-box">
+
+      <div class="touch-info-item">
+        <div class="touch-icon">📍</div>
+        <div>
+          <h4>Office Address</h4>
+          <p>
+            4th Floor, Karan-Tej Bonita, CTS.No.1187/16,
+            Plot No. 549/15, Off Ghole Road, Deshmukh
+            Path, Shivajinagar, Pune, Maharashtra 411005
+          </p>
+        </div>
+      </div>
+  <div class="touch-info-item">
+        <div class="touch-icon">📍</div>
+        <div>
+          <h4>Site Address</h4>
+          <p>
+            Gat No 663/1, Anshul Medora, Ivy Estate Road,
+            Pune - Nagar Highway, behind Tata Croma
+            Showroom, Wagholi, Pune - 412207.
+          </p>
+        </div>
+      </div>
+          <div class="touch-info-item">
+        <div class="touch-icon">📞</div>
+        <div>
+          <h4>Contact Number</h4>
+          <p>+91 9503191919</p>
+        </div>
+      </div>
+
+      <div class="touch-info-item">
+        <div class="touch-icon">✉</div>
+        <div>
+          <h4>Email</h4>
+          <p>medorasales@anshulgroup.com</p>
+        </div>
+      </div>
+
+    </div>
+     <!-- Right Form -->
+    <div class="touch-form-box">
+      <form>
+
+        <input type="text" placeholder="Name*" required>
+        <input type="email" placeholder="Email*" required>
+        <input type="tel" placeholder="Phone Number*" required>
+
+        <textarea placeholder="Message (Optional)"></textarea>
+
+        <button type="submit" class="touch-submit-btn">
+          Submit →
+        </button>
+
+      </form>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Footer Section -->
+<footer class="custom-footer-section">
+
+  <!-- Top Footer Box -->
+  <div class="custom-footer-top">
+
+    <!-- Left Logo Side -->
+    <div class="custom-footer-logo-box">
+      <img src="images/logo.webp" alt="Anshul Medora Logo">
+
+      <p>
+        Crafting women-centric homes for a happier life.
+      </p>
+    </div>
+      <!-- Quick Links -->
+    <div class="custom-footer-links-box">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Overview</a></li>
+        <li><a href="#">Prices</a></li>
+        <li><a href="#">Floor Plan</a></li>
+        <li><a href="#">Amenities</a></li>
+      </ul>
+    </div>
+     <!-- Legal -->
+    <div class="custom-footer-legal-box">
+      <h3>Legal</h3>
+      <ul>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+      </ul>
+    </div>
+
+    <!-- RERA -->
+    <div class="custom-footer-rera-box">
+      <h3>RERA Registered</h3>
+
+      <img src="images/QR.png" alt="QR Code">
+
+      <p class="rera-number">
+        MahaRERA: P52100079331
+      </p>
+
+       <a href="#">
+        maharera.mahaonline.gov.in
+      </a>
+    </div>
+
+ <!-- Divider -->
+  <div class="custom-footer-line"></div>
+
+  <!-- Disclaimer -->
+  <div class="custom-footer-disclaimer">
+
+    <h3>Disclaimer:</h3>
+
+    <p>
+      The content on this website is for informational purposes only and does not
+      constitute an offer for any services. Prices and property availability are
+      subject to change without notice. The images on this site are for representation
+      purposes and may not reflect the actual property. This is the official site of
+      our authorized marketing partner. Your data may be shared with RERA-registered
+      partners for further processing, and we may send updates to the registered mobile
+      number or email. All rights reserved.
+    </p>
+
+  </div>
+
+  <!-- Bottom Copyright -->
+  <div class="custom-footer-bottom">
+    All Rights Reserved @ Anshul Medora 2025 |
+    Designed & Developed by OyeMarketer Pvt Ltd
+  </div>
+
+</footer>
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/919503191919" class="floating-whatsapp" target="_blank">
+  <i class="fab fa-whatsapp"></i>
+</a>
+<!-- ENQUIRE POPUP MODAL -->
+
+<div id="enquireModal" class="enquire-modal">
+
+  <div class="enquire-modal-box">
+
+    <!-- Close Button -->
+    <span class="close-enquire">&times;</span>
+
+    <!-- Logo -->
+    <img src="images/logo.webp" alt="Logo" class="enquire-modal-logo">
+
+    <!-- Heading -->
+    <h2>Curious to know more?</h2>
+
+    <p>
+      Get in touch with us today to book a visit or connect with our sales team!
+    </p>
+
+    <!-- Form -->
+    <form>
+
+      <input type="text" placeholder="Name*" required>
+
+      <input type="email" placeholder="Email*" required>
+
+      <input type="text" placeholder="Phone Number*" required>
+
+      <textarea placeholder="Message (Optional)"></textarea>
+
+      <button type="submit">Submit →</button>
+
+    </form>
+
+  </div>
+
+</div>
+</div>
+<!-- MOBILE BOTTOM BAR -->
+<div class="mobile-bottom-bar">
+
+  <!-- Call -->
+  <a href="tel:+919503191919" class="mobile-btn">
+    <i class="fa-solid fa-phone"></i>
+    <span>Call</span>
+  </a>
+
+  <!-- Enquiry -->
+  <div class="mobile-btn active" onclick="openEnquireModal()">
+    <i class="fa-solid fa-comment-dots"></i>
+    <span>Enquiry</span>
+  </div>
+
+  <!-- WhatsApp -->
+  <a href="https://wa.me/919503191919" target="_blank" class="mobile-btn">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span>WhatsApp</span>
+  </a>
+
+</div>
+<!-- Scroll To Top Button -->
+<a href="#top" class="scroll-top-btn">
+  <i class="fas fa-arrow-up"></i>
+</a>
+<script src="script.js"></script>
+```
+
+</body>
+</html>
